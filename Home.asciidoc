@@ -1,3 +1,7 @@
 Postman https://www.getpostman.com/apps
 Para probar get y post 
 
+api:
+buscar
+consultar por id el libro
+agregar
